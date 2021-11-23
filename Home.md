@@ -8,6 +8,19 @@
 
 <br>
 
+<details><summary>1week</summary>
+
+- 한줄 요약
+
+</details>
+
+<details><summary>2week</summary>
+
+- 한줄 요약
+</details>
+
+<br>
+
 ### Action
 * [ ] 코드 반복 작성
  
