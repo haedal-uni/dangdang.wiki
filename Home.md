@@ -30,6 +30,4 @@
 ### Try
 - TIL 댓글 리뷰(피드백 해주기) _ 개인 블로그
 - WIL 주간회고
-<br>
-
-### daily scrum 
+- 코드 리뷰(branch 병합 시)
