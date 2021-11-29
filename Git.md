@@ -1,1 +1,11 @@
-커밋 메세지
+### Commit
+
+- [add] 기능 추가          
+- [update] 기능 수정        
+- [fix] 버그 해결         
+- [docs] 문서 수정        
+- [delete] 삭제       
+
+뒤에 [#이슈번호]            
+
+ex) [add] index.html 추가 [#1 ]
