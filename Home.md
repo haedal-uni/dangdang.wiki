@@ -27,8 +27,6 @@
 
 <details><summary>1week</summary>
 
-- 한줄 요약
-
 <천소연>
 - 주간일정 : HTML/CSS 작업 완료
 - Keep : 꾸준히 자기학습(성실성)
@@ -46,8 +44,6 @@
 <br>
 
 <details><summary>2week</summary>
-
-- 프로젝트 진행사항
 
 <유제협>
 - 주간일정 : 스프링 변환 및 백엔드 작업 완료하기
