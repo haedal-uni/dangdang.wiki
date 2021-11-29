@@ -28,6 +28,7 @@
 <details><summary>1week</summary>
 
 - 한줄 요약
+
 <천소연>
 - 주간일정 : HTML/CSS 작업 완료
 - Keep : 꾸준히 자기학습(성실성)
