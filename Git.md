@@ -1,3 +1,11 @@
+### Branch
+- main
+- develop
+- feature/upload : 글 업로드 layout 코드 작성 
+
+<br>
+<br>
+
 ### Commit
 
 - [add] 기능 추가          
