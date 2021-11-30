@@ -4,6 +4,11 @@
 - feature/upload : 글 업로드 layout 코드 작성 
 - feature/mainpage : mainpage 사진, 글, 사용자 정보 GET 백엔드 작업
 
+---
+**develop merge branch List**
+ex)- _feature/loginpage : 로그인 백엔드, 서버연결 구현 병합_
+
+
 <br>
 <br>
 
