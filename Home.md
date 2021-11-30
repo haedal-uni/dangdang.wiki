@@ -26,6 +26,8 @@
 <br>
 
 <details><summary>1week</summary>
+
+<br>
                
 <천소연>
 - 주간일정 : HTML/CSS 작업 완료
@@ -50,6 +52,8 @@
 <br>
 
 <details><summary>2week</summary>
+
+<br>
               
 <천소연>
 - 주간일정 : API 설계 및 백엔드 작업
