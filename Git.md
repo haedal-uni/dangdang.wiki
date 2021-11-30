@@ -6,7 +6,11 @@
 
 ---
 **develop merge branch List**
-ex)- _feature/loginpage : 로그인 백엔드, 서버연결 구현 병합_
+
+<br>
+
+ex)
+- _feature/loginpage : 로그인 백엔드, 서버연결 구현 병합_
 
 
 <br>
