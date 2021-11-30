@@ -5,7 +5,7 @@
 - feature/mainpage : mainpage 사진, 글, 사용자 정보 GET 백엔드 작업
 
 ---
-**develop merge branch List**
+#### develop merge branch List
 
 <br>
 
