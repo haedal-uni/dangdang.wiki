@@ -19,3 +19,23 @@ Membership
 강아지 사진 가져오기 | GET | /api/upload | `Upload`
 프로필 정보 가져오기 | GET | /api/User{userId} | `User`
 프로필 사진 가져오기 | GET | /api/User{userId} | `User`
+
+<br>
+
+## ✍🏻 상세보기
+기능 | Method | URL | Return
+|:---:|:---:|:---:|:---:
+피드 정보 가져오기 | GET | /api/feed/{idx} | `Feed`     
+좋아요 저장 | PUT | api/feed/{idx}/like | `Like`    
+
+<br>
+
+## ✍🏻 회원가입 / 로그인
+기능 | Method | URL | Return
+|:---:|:---:|:---:|:---:
+회원 가입 | PUT | /api/user/{idx} | `Joined`
+회원 가입 | PUT | /api/user/{idx} | `Updated`     
+중복 아이디 확인 | GET | api/user/join/id-check | `List<Membership>`
+중복 이메일 확인 | GET | api/user/join/email-check | `List<Membership>`
+로그인 | GET | api/login | `logged`
+비빌번호 분실 | POST | api/user/lost | `email send`
