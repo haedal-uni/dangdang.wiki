@@ -3,7 +3,6 @@
 - develop
 - feature/upload : 글 업로드 layout 코드 작성 
 - feature/backend/mainpage : mainpage 사진, 글, 사용자 정보 GET 백엔드 작업
-- feature/상세정보_API_구현 : 상세정보 페이지 API 작성
 
 ---
 #### develop merge branch List
@@ -12,6 +11,8 @@
 
 ex)
 - _feature/loginpage : 로그인 백엔드, 서버연결 구현 병합_
+
+- feature/상세정보_API_구현 : 상세정보 페이지 API(게시글 가져오기, 댓글 생성/삭제, 좋아요기능) 작성 병합
 
 
 <br>
