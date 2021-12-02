@@ -1,7 +1,7 @@
 <p align="">
 <img src="https://img.shields.io/badge/Java-007396?style=plastic&logo=Java&logoColor=white"/>
 <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=plastic&logo=Spring&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=plastic&logo=MySQL&logoColor=white"/></P>
+<img src="https://img.shields.io/badge/H2-3423A6?style=plastic&logo=H2&logoColor=white"/></P>
 
 ## Team project
 
