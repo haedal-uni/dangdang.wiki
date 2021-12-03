@@ -22,15 +22,6 @@ api 설계, 와이어프레임
 add 외의 형식은 wiki를 참고해주세요
 https://github.com/Lluora/DangDang/wiki/Git
 
-<br>
-
-### Issue 관리
-#### 본인의 issue만 issue가 종료되면 Done에서 삭제해주세요.
-
-Done에는 공지 or 꼭 봐야하는 issue만 남기겠습니다. ***(공지 이동 x)***
-#### ❗지우지 말아주세요❗🙏🏻
-
-
 <br />
 
 ---
