@@ -1,3 +1,11 @@
+### package 명
+***shop.dangdang***       
+ex) package com.sparta.dangdang.controller; → package shop.dangdang.controller;
+
+<br>
+
+---
+
 ### Branch
 - main
 - develop
@@ -5,7 +13,8 @@
 - feature/backend/mainpage : mainpage 사진, 글, 사용자 정보 GET 백엔드 작업
 - feature/feed_datail : 상세보기 페이지와 연동되는 API 코드 작성
 
----
+<br>
+
 #### develop merge branch List
 
 <br>
@@ -16,7 +25,8 @@ ex)
 
 
 <br>
-<br>
+
+---
 
 ### Commit
 
