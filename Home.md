@@ -75,6 +75,8 @@
 
 <details><summary>3week</summary>
 
+<br>
+
 <천소연>
 - 주간일정 : 백엔드 작업(강아지 db 가져오기, 장소 검색 기능)
 
