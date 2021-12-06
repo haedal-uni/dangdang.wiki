@@ -34,7 +34,7 @@ Membership
 기능 | Method | URL | Return
 |:---:|:---:|:---:|:---:
 회원 가입 | PUT | /api/user/{idx} | `Joined`
-회원 가입 | PUT | /api/user/{idx} | `Updated`     
+회원 가입 | PUT | /api/user/ | `Updated`     
 중복 아이디 확인 | GET | api/user/join/id-check | `List<Membership>`
 중복 이메일 확인 | GET | api/user/join/email-check | `List<Membership>`
 로그인 | GET | api/login | `logged`
