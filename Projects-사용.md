@@ -20,5 +20,5 @@ ex)
        
 ### Done
 - Issue가 완료되면 Done 카드에서 삭제해주세요.     
-- Team project가 진행되면서 꼭 봐야할 공지나 회고만 Done에 올려놓겠습니다.       
+- Team project가 진행되면서 꼭 봐야할 공지나 회고는 Notice와 매일 회고를 참고해주세요.       
                  
