@@ -6,8 +6,9 @@ Membership
 ## ✍🏻 게시글 업로드
 기능 | Method | URL | Return
 |:---:|:---:|:---:|:---:
-게시글 저장 | POST | /api/upload | `Upload`     
-강아지 선택 | GET | api/upload | `List<Membership>`    
+게시글 저장 | POST | /registry | {"result": "success","msg": "성공적으로 업로드 되었습니다."}     
+강아지 선택 | GET | /registry | { puppy : "강아지 종" }
+     
 
 <br>
 
