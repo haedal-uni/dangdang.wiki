@@ -34,9 +34,9 @@ Membership
 ## ✍🏻 회원가입 / 로그인
 기능 | Method | URL | Return
 |:---:|:---:|:---:|:---:
-회원 가입 | PUT | /api/user/{idx} | `Joined`
-회원 가입 | PUT | /api/user/ | `Updated`     
+회원 가입 | PUT | /api/user | `Joined`
+회원 수정 | POST | /api/user/{idx} | `Updated`     
 중복 아이디 확인 | GET | api/user/join/id-check | `List<Membership>`
 중복 이메일 확인 | GET | api/user/join/email-check | `List<Membership>`
 로그인 | GET | api/login | `logged`
-비빌번호 분실 | POST | api/user/lost | `email send`
+비밀번호 분실 | POST | api/user/lost | `email send`
