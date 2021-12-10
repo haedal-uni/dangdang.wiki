@@ -15,10 +15,10 @@ Membership
 ## ✍🏻 메인페이지 / 사진페이지
 기능 | Method | URL | Return
 |:---:|:---:|:---:|:---:
-게시글 가져오기 | GET | /mainpage | 'content'
-강아지 사진 가져오기 | GET | /mainpage | 'photo'
-프로필 정보 가져오기 | GET | /mainpage | 'profile'
-프로필 사진 가져오기 | GET | /mainpage | 'profileImg'
+게시글 가져오기 | GET | /mainpage | 'mainPageDtos'
+강아지 사진 가져오기 | GET | /mainpage | 'mainPageDtos'
+프로필 정보 가져오기 | GET | /mainpage | 'mainPageDtos'
+프로필 사진 가져오기 | GET | /mainpage | 'mainPageDtos'
 
 <br>
 
